@@ -80,7 +80,7 @@
         "ULJM-06081",
         "NPJH-50581"
       ],
-      "source": "https://github.com/LempereurTom/persona2-launcher/tree/main/ep-fr",
+      "source": "https://github.com/Persona2Launcher/persona2-launcher/tree/main/ep-fr",
       "base": "ep-en",
       "tool": "ep-build",
       "status": "dl",

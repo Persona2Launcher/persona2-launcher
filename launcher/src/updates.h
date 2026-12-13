@@ -15,7 +15,7 @@ struct UpdateInfo {
 };
 
 // Release repositories (owner/name).
-inline constexpr const char* kLauncherRepo = "LempereurTom/persona2-launcher";
+inline constexpr const char* kLauncherRepo = "Persona2Launcher/persona2-launcher";
 inline constexpr const char* kRecompRepo = "Saumayd/Persona2-PSP-Recomp";
 
 // True if tag b is a newer version than a ("v1.2" > "1.1.9"; non-numeric parts are ignored).

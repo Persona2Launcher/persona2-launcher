@@ -2,6 +2,13 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/). Versions: [SemVer](https://semver.org/).
 
+## [1.1.2] - 2026-12-13
+
+### Changed
+- The repository moved to the **Persona2Launcher** GitHub organization
+  (github.com/Persona2Launcher/persona2-launcher). Update checks, the RecompLauncher manifest,
+  the patch catalogue and the issue links point there. Old links redirect.
+
 ## [1.1.1] - 2026-12-07
 
 ### Added

@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Discussions (questions, aide / help)
-    url: https://github.com/LempereurTom/persona2-launcher/discussions
+    url: https://github.com/Persona2Launcher/persona2-launcher/discussions
     about: Pour une question ou de l'aide à l'installation. / Questions and installation help.
   - name: Traduction d'Innocent Sin (Grimoire du Cœur)
     url: https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP/issues

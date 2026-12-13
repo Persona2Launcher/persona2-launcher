@@ -2,7 +2,7 @@
   "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
   "format": 1,
   "name": "Persona 2 Recomp",
-  "repo": "LempereurTom/persona2-launcher",
+  "repo": "Persona2Launcher/persona2-launcher",
   "system": {
     "windows": {
       "version": "10"
